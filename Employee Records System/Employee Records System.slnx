@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Employee Records System/Employee Records System.vcxproj" Id="c8b6b81f-eb0e-49f3-876c-95922278b43f" />
+</Solution>

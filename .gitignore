@@ -1,0 +1,19 @@
+## Visual Studio User-Specific Files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Built Application Files
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio Local Settings
+.vs/
+*.opensdf
+*.sdf
+*.cachefile
