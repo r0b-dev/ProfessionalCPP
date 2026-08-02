@@ -30,9 +30,9 @@ void displayWords(const vector<string>& words, int longestWordLength) {
 	for (const string& word : words) {
 		if (count % 5 == 0) {
 			println();
-			print("|");
+			print("| ");
 		}
-		print("{:^{}}|", word, longestWordLength);
+		print("{:^{}} | ", word, longestWordLength);
 		count++;
 	}
 }
